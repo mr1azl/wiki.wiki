@@ -1,4 +1,4 @@
-Welcome to **infra** - XXXX analytics platform powered by [Spark][spark], [Kafka][kafka] and [Memesql][memsql] and others.
+Welcome to **infra** - XXXX analytics platform powered by [Spark][spark], [Kafka][kafka] and [Memesql][memsql] [v][kk]others.
 
 This wiki is the main source of documentation for all projects.
 
