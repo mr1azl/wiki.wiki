@@ -20,4 +20,5 @@ Send us an email.
 [mongodb]: http://www.mongodb.org/
 [memsql]: http://www.memsql.com/
 [redis]: http://redis.io/
+[kk]: html/tr_utils.html
 
