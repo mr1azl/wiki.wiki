@@ -1,6 +1,6 @@
 **Tech doc**
 
-* [README](readme.md)
+* [README](mr1azl/wiki/readme.md)
 * [[analyse.py]]
 * [[Frequently Asked Questions|FAQ]]
 * [[Help Topics]]
